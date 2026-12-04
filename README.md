@@ -148,7 +148,11 @@ python rf_pruning.py
 ## Pre-trained Models
 
 
+### Questions & Contact
 
+If you have any questions, please open an issue or contact us at [yxb_2023@bjtu.edu.cn](mailto:yxb_2023@bjtu.edu.cn).
+
+      
 
 
 
